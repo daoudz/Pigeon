@@ -1,0 +1,512 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		026DAA68F8F07045C5F3F44C /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE9EA2B1D9CD722547A0B344 /* ChatMessage.swift */; };
+		02AE74C300FD71ED323DB4A4 /* InternetAnd5GConnectivityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFC8D971A57C6AA696A1648 /* InternetAnd5GConnectivityTests.swift */; };
+		03A7A4257DE2B4B681470376 /* CryptoEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55ED57952D43810919C90E38 /* CryptoEngineTests.swift */; };
+		03F6878FCD96EF75919B849D /* IdentitySecurityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F1DA66F8F018DFA10E16EB7 /* IdentitySecurityView.swift */; };
+		0844FCD0F87933275CE94016 /* ActiveSessionRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C33BFDC30F9A8A6EB1D306F /* ActiveSessionRegistry.swift */; };
+		11B8C724C8F67532C321E12A /* AudioLevelMeterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5E01DAA5018AD05971E106 /* AudioLevelMeterView.swift */; };
+		15B0062081C41E561E788BA5 /* StunClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 074641087FC5E4C8719F8980 /* StunClient.swift */; };
+		17B172886BFEB0110DEB681F /* PigeonTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AFA617A5F8CAAA5969D7D4C /* PigeonTheme.swift */; };
+		19DA1D5026760E52D4E4BF61 /* PigeonAppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 487DAC1336088820234153AE /* PigeonAppViewModel.swift */; };
+		1D1E95107408330A3320840D /* ViewModelAndHIGWorkflowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C3F89652A4E95338630E0E1 /* ViewModelAndHIGWorkflowTests.swift */; };
+		314E6DCD0763C289B1B51BFF /* InviteTokenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D914455F8C54C0760A9AFF0D /* InviteTokenTests.swift */; };
+		33BEC64A0A09C0882F5B9A4F /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD6CB02249341BCBD119490 /* NetworkUtils.swift */; };
+		38FD04050CC4692D100FFDB2 /* PosixSockets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DE2AEECB3A1D137B27686AC /* PosixSockets.swift */; };
+		546DC7E678B858664935FEA6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AC9871A5EF2457B6F4E98C76 /* PrivacyInfo.xcprivacy */; };
+		55148EAE361651D09A2B18DE /* QRCodeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A04D1F3A75983C6D24D8AC0 /* QRCodeRenderer.swift */; };
+		5B57A240D4706B71CCFA90F4 /* InvitePreviewCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BBB536406E47240EF1B7C2F /* InvitePreviewCard.swift */; };
+		5FDF93DF1FF13BEAA938330A /* AudioCodecAndJitterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64578F890DE8A42932863F29 /* AudioCodecAndJitterTests.swift */; };
+		664AB3C98DB2F6BE8DD41637 /* CryptoEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00A6B25B7640186D065BE62F /* CryptoEngine.swift */; };
+		66F405B98C472894C16C57ED /* CallSystemIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52241DC9BE026F2A411F4C88 /* CallSystemIntegration.swift */; };
+		67ABAD3FB122D2E3D7639487 /* ContactItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B75F1C85CA47FDC183EBBD68 /* ContactItem.swift */; };
+		6CFDD3551EBBEB911242A0E0 /* ServerlessRendezvousChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCABD2C270308CD150161E14 /* ServerlessRendezvousChannel.swift */; };
+		7CCEFA97116FF13CC7DEE8CE /* PigeonRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68ADB5181CF5C8841531AC79 /* PigeonRootView.swift */; };
+		7E803377E511141BA52AEA8F /* ContactsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CEE6CE46D73BFF4B5CDEDC0 /* ContactsRepository.swift */; };
+		7EA930062CF164C6FA6C5753 /* PigeonApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6190F24D6BDF0A09D9BC3B3C /* PigeonApp.swift */; };
+		8BFF8B43940578A5493754AD /* SafetyNumberSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10753D17594E37CE7ECD1119 /* SafetyNumberSheet.swift */; };
+		909335E97DE3CFA46C029FCF /* ImageCompressor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E4582A3C451923AB6934AC1 /* ImageCompressor.swift */; };
+		96935D317FFDE475C917CCF8 /* BinaryCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36EB6FC3E179F0A40D441902 /* BinaryCodec.swift */; };
+		A7337F53C1FEE58D825A32DB /* JitterBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 495AB288EAA2B8A2C73D38DA /* JitterBuffer.swift */; };
+		A7C2CF201DF0ED13A36FDBD3 /* P2PSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCB755572ADAD093B1DABFF7 /* P2PSessionManager.swift */; };
+		A8D59A0C2A70154B46F2ADC5 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65399127E2282FCB4FBAC665 /* AudioEngine.swift */; };
+		B5FE38FEC97E44736FCE76C9 /* CallDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E47810F287AF1F6F368BC6C /* CallDashboardView.swift */; };
+		BF71E95F4350649DA521CE68 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20CCFD6619501D6BB5BF69D0 /* Assets.xcassets */; };
+		E07A3A034CFE5D1A76899039 /* InviteToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55510980C8E57CAA581CF52F /* InviteToken.swift */; };
+		E27C92EE140DF7B716B0303F /* AdpcmCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61E9FF15785A3E134DC618B9 /* AdpcmCodec.swift */; };
+		E76941EACE415EBA8B8124B8 /* P2PCallSessionIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF232C74B7A0EA1C607544D2 /* P2PCallSessionIntegrationTests.swift */; };
+		EEFBF6D6140BB2AE49C162C7 /* ActiveCallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 920D270D7FADD80F360EF62C /* ActiveCallView.swift */; };
+		F11DE0B819C2BCE7A40C8A8A /* ContactsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4662153AE639E7AF636994F5 /* ContactsListView.swift */; };
+		F399C2400BC6AAE22A1DDA78 /* FullScreenImageSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C39DE4A803B7407E50DD321 /* FullScreenImageSheet.swift */; };
+		F3ECB4165E37C917F46BA656 /* ShieldLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76E09516C98AAFBAD298471F /* ShieldLogoView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E0E9FE3EEEF823DA2F256ECD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6C37DC858E3850A56F47847A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FBEA34EAA05F0199646A1EEE;
+			remoteInfo = Pigeon;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00A6B25B7640186D065BE62F /* CryptoEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CryptoEngine.swift; path = Sources/PigeonCore/Crypto/CryptoEngine.swift; sourceTree = "<group>"; };
+		03E7F776E75448B4E60685CD /* Pigeon/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Pigeon/Info.plist; sourceTree = "<group>"; };
+		074641087FC5E4C8719F8980 /* StunClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StunClient.swift; path = Sources/PigeonCore/Net/StunClient.swift; sourceTree = "<group>"; };
+		0DFC8D971A57C6AA696A1648 /* InternetAnd5GConnectivityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InternetAnd5GConnectivityTests.swift; path = Tests/PigeonTests/InternetAnd5GConnectivityTests.swift; sourceTree = "<group>"; };
+		10753D17594E37CE7ECD1119 /* SafetyNumberSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SafetyNumberSheet.swift; path = Sources/PigeonUI/Views/SafetyNumberSheet.swift; sourceTree = "<group>"; };
+		1E4582A3C451923AB6934AC1 /* ImageCompressor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImageCompressor.swift; path = Sources/PigeonCore/Net/ImageCompressor.swift; sourceTree = "<group>"; };
+		20CCFD6619501D6BB5BF69D0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Pigeon/Assets.xcassets; sourceTree = "<group>"; };
+		2C3F89652A4E95338630E0E1 /* ViewModelAndHIGWorkflowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ViewModelAndHIGWorkflowTests.swift; path = Tests/PigeonTests/ViewModelAndHIGWorkflowTests.swift; sourceTree = "<group>"; };
+		36EB6FC3E179F0A40D441902 /* BinaryCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BinaryCodec.swift; path = Sources/PigeonCore/Protocol/BinaryCodec.swift; sourceTree = "<group>"; };
+		4662153AE639E7AF636994F5 /* ContactsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContactsListView.swift; path = Sources/PigeonUI/Views/ContactsListView.swift; sourceTree = "<group>"; };
+		487DAC1336088820234153AE /* PigeonAppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PigeonAppViewModel.swift; path = Sources/PigeonCore/Services/PigeonAppViewModel.swift; sourceTree = "<group>"; };
+		495AB288EAA2B8A2C73D38DA /* JitterBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = JitterBuffer.swift; path = Sources/PigeonCore/Audio/JitterBuffer.swift; sourceTree = "<group>"; };
+		4BBB536406E47240EF1B7C2F /* InvitePreviewCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InvitePreviewCard.swift; path = Sources/PigeonUI/Components/InvitePreviewCard.swift; sourceTree = "<group>"; };
+		52241DC9BE026F2A411F4C88 /* CallSystemIntegration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CallSystemIntegration.swift; path = Sources/PigeonCore/Services/CallSystemIntegration.swift; sourceTree = "<group>"; };
+		55510980C8E57CAA581CF52F /* InviteToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InviteToken.swift; path = Sources/PigeonCore/Protocol/InviteToken.swift; sourceTree = "<group>"; };
+		55ED57952D43810919C90E38 /* CryptoEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CryptoEngineTests.swift; path = Tests/PigeonTests/CryptoEngineTests.swift; sourceTree = "<group>"; };
+		5C33BFDC30F9A8A6EB1D306F /* ActiveSessionRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ActiveSessionRegistry.swift; path = Sources/PigeonCore/Net/ActiveSessionRegistry.swift; sourceTree = "<group>"; };
+		5C39DE4A803B7407E50DD321 /* FullScreenImageSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FullScreenImageSheet.swift; path = Sources/PigeonUI/Views/FullScreenImageSheet.swift; sourceTree = "<group>"; };
+		6190F24D6BDF0A09D9BC3B3C /* PigeonApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PigeonApp.swift; path = Pigeon/PigeonApp.swift; sourceTree = "<group>"; };
+		61E9FF15785A3E134DC618B9 /* AdpcmCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AdpcmCodec.swift; path = Sources/PigeonCore/Audio/AdpcmCodec.swift; sourceTree = "<group>"; };
+		64578F890DE8A42932863F29 /* AudioCodecAndJitterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioCodecAndJitterTests.swift; path = Tests/PigeonTests/AudioCodecAndJitterTests.swift; sourceTree = "<group>"; };
+		65399127E2282FCB4FBAC665 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioEngine.swift; path = Sources/PigeonCore/Audio/AudioEngine.swift; sourceTree = "<group>"; };
+		68ADB5181CF5C8841531AC79 /* PigeonRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PigeonRootView.swift; path = Sources/PigeonUI/Views/PigeonRootView.swift; sourceTree = "<group>"; };
+		6A04D1F3A75983C6D24D8AC0 /* QRCodeRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = QRCodeRenderer.swift; path = Sources/PigeonUI/Theme/QRCodeRenderer.swift; sourceTree = "<group>"; };
+		76E09516C98AAFBAD298471F /* ShieldLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ShieldLogoView.swift; path = Sources/PigeonUI/Components/ShieldLogoView.swift; sourceTree = "<group>"; };
+		8CEE6CE46D73BFF4B5CDEDC0 /* ContactsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContactsRepository.swift; path = Sources/PigeonCore/Contacts/ContactsRepository.swift; sourceTree = "<group>"; };
+		8E47810F287AF1F6F368BC6C /* CallDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CallDashboardView.swift; path = Sources/PigeonUI/Views/CallDashboardView.swift; sourceTree = "<group>"; };
+		8F1DA66F8F018DFA10E16EB7 /* IdentitySecurityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = IdentitySecurityView.swift; path = Sources/PigeonUI/Views/IdentitySecurityView.swift; sourceTree = "<group>"; };
+		920D270D7FADD80F360EF62C /* ActiveCallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ActiveCallView.swift; path = Sources/PigeonUI/Views/ActiveCallView.swift; sourceTree = "<group>"; };
+		9AFA617A5F8CAAA5969D7D4C /* PigeonTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PigeonTheme.swift; path = Sources/PigeonUI/Theme/PigeonTheme.swift; sourceTree = "<group>"; };
+		9DA71F6C5B3251404E074AA6 /* Pigeon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pigeon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DE2AEECB3A1D137B27686AC /* PosixSockets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PosixSockets.swift; path = Sources/PigeonCore/Net/PosixSockets.swift; sourceTree = "<group>"; };
+		AC9871A5EF2457B6F4E98C76 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Pigeon/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B75F1C85CA47FDC183EBBD68 /* ContactItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContactItem.swift; path = Sources/PigeonCore/Contacts/ContactItem.swift; sourceTree = "<group>"; };
+		BCABD2C270308CD150161E14 /* ServerlessRendezvousChannel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ServerlessRendezvousChannel.swift; path = Sources/PigeonCore/Net/ServerlessRendezvousChannel.swift; sourceTree = "<group>"; };
+		BD5E01DAA5018AD05971E106 /* AudioLevelMeterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioLevelMeterView.swift; path = Sources/PigeonUI/Components/AudioLevelMeterView.swift; sourceTree = "<group>"; };
+		BFD6CB02249341BCBD119490 /* NetworkUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NetworkUtils.swift; path = Sources/PigeonCore/Net/NetworkUtils.swift; sourceTree = "<group>"; };
+		CCA34F3D005FDD540233E7E2 /* PigeonTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PigeonTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D914455F8C54C0760A9AFF0D /* InviteTokenTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InviteTokenTests.swift; path = Tests/PigeonTests/InviteTokenTests.swift; sourceTree = "<group>"; };
+		DF232C74B7A0EA1C607544D2 /* P2PCallSessionIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = P2PCallSessionIntegrationTests.swift; path = Tests/PigeonTests/P2PCallSessionIntegrationTests.swift; sourceTree = "<group>"; };
+		FCB755572ADAD093B1DABFF7 /* P2PSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = P2PSessionManager.swift; path = Sources/PigeonCore/Net/P2PSessionManager.swift; sourceTree = "<group>"; };
+		FE9EA2B1D9CD722547A0B344 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChatMessage.swift; path = Sources/PigeonCore/Net/ChatMessage.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E0D9ABC6ACAA16B15BB61D0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6E33935884F587397A4B2CF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		348721698A48F377A2117D9B /* Pigeon */ = {
+			isa = PBXGroup;
+			children = (
+				03E7F776E75448B4E60685CD /* Pigeon/Info.plist */,
+				6190F24D6BDF0A09D9BC3B3C /* PigeonApp.swift */,
+				61E9FF15785A3E134DC618B9 /* AdpcmCodec.swift */,
+				65399127E2282FCB4FBAC665 /* AudioEngine.swift */,
+				495AB288EAA2B8A2C73D38DA /* JitterBuffer.swift */,
+				B75F1C85CA47FDC183EBBD68 /* ContactItem.swift */,
+				8CEE6CE46D73BFF4B5CDEDC0 /* ContactsRepository.swift */,
+				00A6B25B7640186D065BE62F /* CryptoEngine.swift */,
+				5C33BFDC30F9A8A6EB1D306F /* ActiveSessionRegistry.swift */,
+				FE9EA2B1D9CD722547A0B344 /* ChatMessage.swift */,
+				1E4582A3C451923AB6934AC1 /* ImageCompressor.swift */,
+				BFD6CB02249341BCBD119490 /* NetworkUtils.swift */,
+				FCB755572ADAD093B1DABFF7 /* P2PSessionManager.swift */,
+				9DE2AEECB3A1D137B27686AC /* PosixSockets.swift */,
+				BCABD2C270308CD150161E14 /* ServerlessRendezvousChannel.swift */,
+				074641087FC5E4C8719F8980 /* StunClient.swift */,
+				36EB6FC3E179F0A40D441902 /* BinaryCodec.swift */,
+				55510980C8E57CAA581CF52F /* InviteToken.swift */,
+				52241DC9BE026F2A411F4C88 /* CallSystemIntegration.swift */,
+				487DAC1336088820234153AE /* PigeonAppViewModel.swift */,
+				BD5E01DAA5018AD05971E106 /* AudioLevelMeterView.swift */,
+				4BBB536406E47240EF1B7C2F /* InvitePreviewCard.swift */,
+				76E09516C98AAFBAD298471F /* ShieldLogoView.swift */,
+				9AFA617A5F8CAAA5969D7D4C /* PigeonTheme.swift */,
+				6A04D1F3A75983C6D24D8AC0 /* QRCodeRenderer.swift */,
+				920D270D7FADD80F360EF62C /* ActiveCallView.swift */,
+				8E47810F287AF1F6F368BC6C /* CallDashboardView.swift */,
+				4662153AE639E7AF636994F5 /* ContactsListView.swift */,
+				5C39DE4A803B7407E50DD321 /* FullScreenImageSheet.swift */,
+				8F1DA66F8F018DFA10E16EB7 /* IdentitySecurityView.swift */,
+				68ADB5181CF5C8841531AC79 /* PigeonRootView.swift */,
+				10753D17594E37CE7ECD1119 /* SafetyNumberSheet.swift */,
+				20CCFD6619501D6BB5BF69D0 /* Assets.xcassets */,
+				AC9871A5EF2457B6F4E98C76 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Pigeon;
+			sourceTree = "<group>";
+		};
+		4154296E07610A9FC3521735 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9DA71F6C5B3251404E074AA6 /* Pigeon.app */,
+				CCA34F3D005FDD540233E7E2 /* PigeonTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		69576383710E607DD120A900 /* PigeonTests */ = {
+			isa = PBXGroup;
+			children = (
+				64578F890DE8A42932863F29 /* AudioCodecAndJitterTests.swift */,
+				55ED57952D43810919C90E38 /* CryptoEngineTests.swift */,
+				0DFC8D971A57C6AA696A1648 /* InternetAnd5GConnectivityTests.swift */,
+				D914455F8C54C0760A9AFF0D /* InviteTokenTests.swift */,
+				DF232C74B7A0EA1C607544D2 /* P2PCallSessionIntegrationTests.swift */,
+				2C3F89652A4E95338630E0E1 /* ViewModelAndHIGWorkflowTests.swift */,
+			);
+			name = PigeonTests;
+			sourceTree = "<group>";
+		};
+		FD0B5086321337CF15A15FEE = {
+			isa = PBXGroup;
+			children = (
+				348721698A48F377A2117D9B /* Pigeon */,
+				69576383710E607DD120A900 /* PigeonTests */,
+				4154296E07610A9FC3521735 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		91706FF4F3FBBD1FEA140043 /* PigeonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A282A941B0C2E20B259F45F /* Build configuration list for PBXNativeTarget "PigeonTests" */;
+			buildPhases = (
+				5722ABE090167A4758925837 /* Sources */,
+				6E0D9ABC6ACAA16B15BB61D0 /* Frameworks */,
+				F651DAFFB164D008BA5340D0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E1D656701AC6D8EFCD555054 /* PBXTargetDependency */,
+			);
+			name = PigeonTests;
+			productName = PigeonTests;
+			productReference = CCA34F3D005FDD540233E7E2 /* PigeonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FBEA34EAA05F0199646A1EEE /* Pigeon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1E6C38DDD87B820ED5E0801C /* Build configuration list for PBXNativeTarget "Pigeon" */;
+			buildPhases = (
+				62C559FBF99874A0C988061D /* Sources */,
+				F6E33935884F587397A4B2CF /* Frameworks */,
+				09CA66E86371D800A1693A94 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Pigeon;
+			productName = Pigeon;
+			productReference = 9DA71F6C5B3251404E074AA6 /* Pigeon.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6C37DC858E3850A56F47847A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					91706FF4F3FBBD1FEA140043 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = FBEA34EAA05F0199646A1EEE;
+					};
+					FBEA34EAA05F0199646A1EEE = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3F1DF30358A2A7C110AC4114 /* Build configuration list for PBXProject "Pigeon" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FD0B5086321337CF15A15FEE;
+			productRefGroup = 4154296E07610A9FC3521735 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FBEA34EAA05F0199646A1EEE /* Pigeon */,
+				91706FF4F3FBBD1FEA140043 /* PigeonTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		09CA66E86371D800A1693A94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF71E95F4350649DA521CE68 /* Assets.xcassets in Resources */,
+				546DC7E678B858664935FEA6 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F651DAFFB164D008BA5340D0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5722ABE090167A4758925837 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5FDF93DF1FF13BEAA938330A /* AudioCodecAndJitterTests.swift in Sources */,
+				03A7A4257DE2B4B681470376 /* CryptoEngineTests.swift in Sources */,
+				02AE74C300FD71ED323DB4A4 /* InternetAnd5GConnectivityTests.swift in Sources */,
+				314E6DCD0763C289B1B51BFF /* InviteTokenTests.swift in Sources */,
+				E76941EACE415EBA8B8124B8 /* P2PCallSessionIntegrationTests.swift in Sources */,
+				1D1E95107408330A3320840D /* ViewModelAndHIGWorkflowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		62C559FBF99874A0C988061D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7EA930062CF164C6FA6C5753 /* PigeonApp.swift in Sources */,
+				E27C92EE140DF7B716B0303F /* AdpcmCodec.swift in Sources */,
+				A8D59A0C2A70154B46F2ADC5 /* AudioEngine.swift in Sources */,
+				A7337F53C1FEE58D825A32DB /* JitterBuffer.swift in Sources */,
+				67ABAD3FB122D2E3D7639487 /* ContactItem.swift in Sources */,
+				7E803377E511141BA52AEA8F /* ContactsRepository.swift in Sources */,
+				664AB3C98DB2F6BE8DD41637 /* CryptoEngine.swift in Sources */,
+				0844FCD0F87933275CE94016 /* ActiveSessionRegistry.swift in Sources */,
+				026DAA68F8F07045C5F3F44C /* ChatMessage.swift in Sources */,
+				909335E97DE3CFA46C029FCF /* ImageCompressor.swift in Sources */,
+				33BEC64A0A09C0882F5B9A4F /* NetworkUtils.swift in Sources */,
+				A7C2CF201DF0ED13A36FDBD3 /* P2PSessionManager.swift in Sources */,
+				38FD04050CC4692D100FFDB2 /* PosixSockets.swift in Sources */,
+				6CFDD3551EBBEB911242A0E0 /* ServerlessRendezvousChannel.swift in Sources */,
+				15B0062081C41E561E788BA5 /* StunClient.swift in Sources */,
+				96935D317FFDE475C917CCF8 /* BinaryCodec.swift in Sources */,
+				E07A3A034CFE5D1A76899039 /* InviteToken.swift in Sources */,
+				66F405B98C472894C16C57ED /* CallSystemIntegration.swift in Sources */,
+				19DA1D5026760E52D4E4BF61 /* PigeonAppViewModel.swift in Sources */,
+				11B8C724C8F67532C321E12A /* AudioLevelMeterView.swift in Sources */,
+				5B57A240D4706B71CCFA90F4 /* InvitePreviewCard.swift in Sources */,
+				F3ECB4165E37C917F46BA656 /* ShieldLogoView.swift in Sources */,
+				17B172886BFEB0110DEB681F /* PigeonTheme.swift in Sources */,
+				55148EAE361651D09A2B18DE /* QRCodeRenderer.swift in Sources */,
+				EEFBF6D6140BB2AE49C162C7 /* ActiveCallView.swift in Sources */,
+				B5FE38FEC97E44736FCE76C9 /* CallDashboardView.swift in Sources */,
+				F11DE0B819C2BCE7A40C8A8A /* ContactsListView.swift in Sources */,
+				F399C2400BC6AAE22A1DDA78 /* FullScreenImageSheet.swift in Sources */,
+				03F6878FCD96EF75919B849D /* IdentitySecurityView.swift in Sources */,
+				7CCEFA97116FF13CC7DEE8CE /* PigeonRootView.swift in Sources */,
+				8BFF8B43940578A5493754AD /* SafetyNumberSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E1D656701AC6D8EFCD555054 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FBEA34EAA05F0199646A1EEE /* Pigeon */;
+			targetProxy = E0E9FE3EEEF823DA2F256ECD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6339EB166F78A9881A0AFD96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pigeon.voice.iosTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pigeon.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pigeon";
+			};
+			name = Debug;
+		};
+		6568AA6CD2A7CAF3E307701A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pigeon.voice.iosTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pigeon.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pigeon";
+			};
+			name = Release;
+		};
+		76948C8E0389592033222544 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BC52221D0D5D491CE8486274 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Pigeon/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pigeon.voice.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D9595CD5F666F0547B1E9B42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Pigeon/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pigeon.voice.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F11D6AC93AACFEF6663321FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A282A941B0C2E20B259F45F /* Build configuration list for PBXNativeTarget "PigeonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6339EB166F78A9881A0AFD96 /* Debug */,
+				6568AA6CD2A7CAF3E307701A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1E6C38DDD87B820ED5E0801C /* Build configuration list for PBXNativeTarget "Pigeon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9595CD5F666F0547B1E9B42 /* Debug */,
+				BC52221D0D5D491CE8486274 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3F1DF30358A2A7C110AC4114 /* Build configuration list for PBXProject "Pigeon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				76948C8E0389592033222544 /* Debug */,
+				F11D6AC93AACFEF6663321FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6C37DC858E3850A56F47847A /* Project object */;
+}

@@ -1,3 +1,4 @@
+# Android / Gradle
 *.iml
 .gradle
 /local.properties
@@ -14,3 +15,17 @@ app/build
 keystore.properties
 *.apk
 release-artifacts/
+
+# iOS / Xcode / SwiftPM
+.build/
+.swiftpm/
+DerivedData/
+ios/build/
+*.xcuserdata
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.ipa
+*.dSYM.zip
+*.dSYM
