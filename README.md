@@ -5,6 +5,7 @@
 **Direct peer-to-peer (P2P) end-to-end encrypted VoIP voice calls, real-time text chat, and verified photo sharing between Android and iOS devices over Wi-Fi LAN, 4G/5G mobile networks, and the Internet — with zero custom servers.**
 
 [![Release v0.1](https://img.shields.io/github/v/release/daoudz/Pigeon?include_prereleases&label=Android%20Release&color=00E676)](https://github.com/daoudz/Pigeon/releases/tag/v0.1)
+[![iOS CI](https://github.com/daoudz/Pigeon/actions/workflows/ios.yml/badge.svg)](https://github.com/daoudz/Pigeon/actions/workflows/ios.yml)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026--34)-3DDC84?logo=android&logoColor=white)](https://github.com/daoudz/Pigeon/releases/tag/v0.1)
 [![iOS](https://img.shields.io/badge/iOS-17.0%2B%20(Swift%20%26%20SwiftUI)-000000?logo=apple&logoColor=white)](#ios-native-swift--swiftui)
 [![Interop](https://img.shields.io/badge/Cross--Platform-Android%20%E2%86%94%20iOS%20Wire%20Compatible-29B6F6)](#cross-platform-interoperability-android--ios)
@@ -142,8 +143,14 @@ flowchart LR
    - **Verify**: Confirm the 6-digit **SAS** safety number matches on both screens and start talking, texting, or sharing encrypted photos.
 
 ### Option 2: Install on iOS (iPhone & iPad)
-> **Note on iOS direct install links:** Unlike Android APKs, Apple requires every iOS app to be cryptographically signed before installation on a physical iPhone. Public one-tap beta install links require **Apple TestFlight** (via a paid Apple Developer Program account). Until a public TestFlight link is published, you can install Pigeon for iOS directly onto your iPhone for free with Xcode:
+> **Note on iOS direct install links:** Unlike Android APKs, Apple requires every iOS app to be cryptographically signed before installation on a physical iPhone. Public one-tap beta install links require **Apple TestFlight** (via a paid Apple Developer Program account). Until a public TestFlight link is published, you have two free ways to install Pigeon on iOS:
 
+#### A. Sideload Prebuilt Unsigned `.ipa` (AltStore / SideStore / Sideloadly — No Xcode Required)
+1. Download **`Pigeon-iOS-unsigned.ipa`** from the latest [**iOS CI & Unsigned IPA**](https://github.com/daoudz/Pigeon/actions/workflows/ios.yml) workflow run artifact (or from [GitHub Releases](https://github.com/daoudz/Pigeon/releases) once attached to a release).
+2. Install it onto your iPhone using **AltStore**, **SideStore**, or **Sideloadly** with your own free Apple ID.
+3. On first launch, trust your developer profile in **Settings → General → VPN & Device Management**.
+
+#### B. Build & Install from Source via Xcode (macOS)
 1. Open **`ios/Pigeon.xcodeproj`** in **Xcode 15.4 / 16.0+** on macOS.
 2. Select the **`Pigeon`** target → **Signing & Capabilities** → choose your Apple ID under **Team** (a free personal Apple ID works) and change the Bundle Identifier if prompted.
 3. Connect your iPhone (iOS 17.0+), select it as the run destination, and press **⌘R**.

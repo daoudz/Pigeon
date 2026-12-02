@@ -1,0 +1,80 @@
+name: iOS CI & Unsigned IPA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios.yml"
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Optional existing release tag to attach Pigeon-iOS-unsigned.ipa (e.g., v0.1)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  test-and-build-ipa:
+    name: Test & Build Unsigned iOS IPA
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show Xcode & Swift versions
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Run Swift unit & integration tests
+        working-directory: ios
+        run: swift test
+
+      - name: Build unsigned Release iOS app
+        run: |
+          xcodebuild \
+            -project ios/Pigeon.xcodeproj \
+            -scheme Pigeon \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath ios/build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            build
+
+      - name: Package unsigned IPA
+        run: |
+          rm -rf Payload Pigeon-iOS-unsigned.ipa
+          mkdir -p Payload
+          cp -R ios/build/Build/Products/Release-iphoneos/Pigeon.app Payload/
+          zip -r -y Pigeon-iOS-unsigned.ipa Payload
+          ls -lh Pigeon-iOS-unsigned.ipa
+
+      - name: Upload IPA workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Pigeon-iOS-unsigned-ipa
+          path: Pigeon-iOS-unsigned.ipa
+          if-no-files-found: error
+
+      - name: Attach unsigned IPA to GitHub Release
+        if: github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && inputs.release_tag != '')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ github.event.release.tag_name || inputs.release_tag }}"
+          echo "Uploading Pigeon-iOS-unsigned.ipa to release: $TAG"
+          gh release upload "$TAG" Pigeon-iOS-unsigned.ipa --clobber
